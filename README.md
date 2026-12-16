@@ -36,6 +36,7 @@ This curated list showcases cutting-edge **AI Agents**, **LLM frameworks**, **Op
 | **[Vic.ai](https://www.vic.ai/)** | **$208M Valuation** ($13.9M ARR) | $2,083 / month ($25,000/yr base) | 14-Day Custom Trial Sandbox | **Autonomous Accounts Payable.** AI learns line-item GL coding for Sage, Foundation, and QuickBooks. |
 | **[Document Crunch](https://www.documentcrunch.com/)** | **Acquired by Trimble** ($39.1M Raised) | $450 / month | Free Contract Risk Checklist Assessment Tool | **Contract Risk & Compliance AI.** Shreds project manuals to identify liquidated damages & liability. |
 | **[Beiing Human](https://www.beiinghuman.com/)** | Early-Stage / Seed ($2M ARR) | $250 / month | 7-Day Free Trial (100 Document Processing Limit) | **3-Way Invoice Matching.** Extracts field receiving tickets to validate POs against vendor invoices. |
+| **[CertWeekly](https://certweekly.com/)** | Bootstrapped (launched 2026) | $39 / month | First Weekly Report Free (No Card) | **Certified Payroll Compliance.** Turns a weekly timesheet CSV into the federal WH-347 PDF and California eCPR file, and flags workers paid under the prevailing-wage rates you enter. |
 
 ---
 
